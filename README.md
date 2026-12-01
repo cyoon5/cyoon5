@@ -1,32 +1,23 @@
 # Chanyee Yoon
 
-### Computer Science Student @ UBC Okanagan
+**Computer Science Student @ UBC Okanagan**
 
-I'm interested in software engineering, backend development, and data engineering. I enjoy building applications, working with databases, and learning how systems work behind the scenes.
+Email: chanyeeyoon@gmail.com
 
-\<p align="left">   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/chanyeeyoon/](https://www.linkedin.com/in/chanyeeyoon/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/cyoon5](https://github.com/cyoon5)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=ts,js,python,java,html,css](https://skillicons.dev/icons?i=ts,js,python,java,html,css)" />
-\</p>
+![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) ![Python](https://skillicons.dev/icons?i=python) ![Java](https://skillicons.dev/icons?i=java) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
 
 **Frameworks & Libraries**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi)" />
-\</p>
+![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 
 **Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,firebase,docker,git,github,githubactions](https://skillicons.dev/icons?i=postgres,mongodb,firebase,docker,git,github,githubactions)" />
-\</p>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Firebase](https://skillicons.dev/icons?i=firebase) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github)
 
-## 🚀 Currently Working On
-
-- [Summoner.gg](https://summoner-gg.vercel.app/) – League of Legends analytics platform.
-- Exploring system design, data engineering, and AI-assisted development.
+---
